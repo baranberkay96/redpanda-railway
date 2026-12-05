@@ -1,8 +1,8 @@
-# Redpanda v26 Kafka-Compatible Streaming — Railway template spec
+# Redpanda Kafka-Compatible Streaming — Railway template spec
 
 ## Listing
 
-- **Name:** Redpanda v26 Kafka-Compatible Streaming (LISTINGS_ROUND2 base name with the pinned major, Redpanda's own `v` convention: `v26.2.4`).
+- **Name:** Redpanda Kafka-Compatible Streaming (LISTINGS_ROUND2 base name with the pinned major, Redpanda's own `v` convention: `v26.2.4`).
 - **Description (64 chars):** Kafka API streaming with Redpanda Console. No ZooKeeper, no JVM.
 - **Category:** Queues
 - **Tags:** redpanda, kafka, streaming, event-streaming, message-queue, schema-registry, console

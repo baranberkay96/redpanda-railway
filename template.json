@@ -1,5 +1,5 @@
 {
-  "name": "Redpanda v26 Kafka-Compatible Streaming",
+  "name": "Redpanda Kafka-Compatible Streaming",
   "description": "Kafka API streaming with Redpanda Console. No ZooKeeper, no JVM.",
   "category": "Queues",
   "tags": [
@@ -252,5 +252,6 @@
         }
       }
     }
-  }
+  },
+  "idSeed": "Redpanda v26 Kafka-Compatible Streaming"
 }
